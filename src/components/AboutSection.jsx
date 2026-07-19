@@ -82,14 +82,6 @@ export default function AboutSection() {
                 intelligent applications, conducting research, and solving
                 real-world problems through technology.
               </p>
-              <a
-                className="about-resume"
-                href="/resume.pdf"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Resume
-              </a>
             </div>
 
             {/* ── Staggered milestones ── */}

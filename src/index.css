@@ -1673,7 +1673,16 @@ a {
 
 .contact-heading {
   margin: 0;
-  color: #1a1d2e;
+  color: transparent;
+  background: linear-gradient(
+  100deg,
+  #063d3a 5%,
+  #1de9d3 50%,
+  #0a6d64 75%,
+  #022c2a 100%
+);
+  background-clip: text;
+  -webkit-background-clip: text;
   font-size: clamp(42px, 3.4vw, 62px);
   font-weight: 900;
   letter-spacing: -.055em;
